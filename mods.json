@@ -1182,6 +1182,26 @@
    "image": "img/11943.webp"
   },
   {
+   "dir": "DeepVault",
+   "id": 14453,
+   "name": "Deep Vault",
+   "tagline": "Infinite Storage You Can Open Anywhere",
+   "summary": "Your own vault with no bottom, opened with a hotkey (Home) anywhere: Stash all from your backpack and keep looting. Every kind of item is one slot with a count, gear keeps its quality and mods, and search, categories and sort find it again. Kept by the server, saved with your world. Server and every client, game 3.2-3.5, EAC off.",
+   "version": "1.0.0",
+   "downloads": 26,
+   "nexus_downloads": 15,
+   "modsite_downloads": 11,
+   "endorsements": 0,
+   "category": "Gameplay",
+   "created": "2026-12-11",
+   "updated": "2026-12-11",
+   "install": "both",
+   "picture_url": "https://staticdelivery.nexusmods.com/mods/1059/images/14453/14453-1796994446-1770397739.jpg",
+   "nexus_url": "https://www.nexusmods.com/7daystodie/mods/14453",
+   "modsite_url": "https://7daystodiemods.com/mods/tehaons-deep-vault-infinite-storage-you-can-open-anywhere",
+   "image": "img/14453.webp"
+  },
+  {
    "dir": "HiddenPasscodes",
    "id": 12096,
    "name": "Hidden Passcodes (Server-Side)",

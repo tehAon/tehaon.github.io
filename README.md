@@ -1,6 +1,6 @@
 # tehAon · 7 Days to Die mods
 
-60 mods, 46,568 downloads on Nexus Mods and 7daystodiemods. Browse them with pictures at **[tehaon.github.io](https://tehaon.github.io/)**. Every download lives on [Nexus Mods](https://next.nexusmods.com/profile/tehAon) (and [7daystodiemods.com](https://7daystodiemods.com/profiles/kb654687) for some).
+61 mods, 46,594 downloads on Nexus Mods and 7daystodiemods. Browse them with pictures at **[tehaon.github.io](https://tehaon.github.io/)**. Every download lives on [Nexus Mods](https://next.nexusmods.com/profile/tehAon) (and [7daystodiemods.com](https://7daystodiemods.com/profiles/kb654687) for some).
 
 Join the tehAon Discord: test fixes before they ship, request mods or features, vote on what I build next, get bug help. All free: [discord.gg/DYCzCPSvwa](https://discord.gg/DYCzCPSvwa).
 
@@ -77,6 +77,7 @@ _Everyone installs it._
 - **Modern Home** — Modern Furniture and Decor with Working Mirrors · v1.0.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14445) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-modern-home-modern-furniture-and-decor-with-working-mirrors) · 77 downloads
 - **Place Anything** — Put Any Item on Tables and Shelves as Decor · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14447) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-place-anything-put-any-item-on-tables-and-shelves-as-decor) · 48 downloads
 - **Missing Shapes** — Roof Fillers and Chimney Parts · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14446) · [7daystodiemods](https://7daystodiemods.com/mods/missing-shapes-roof-fillers-and-chimney-parts) · 37 downloads
+- **Deep Vault** — Infinite Storage You Can Open Anywhere · v1.0.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14453) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-deep-vault-infinite-storage-you-can-open-anywhere) · 26 downloads
 
 ## Either side
 
