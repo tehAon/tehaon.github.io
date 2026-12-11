@@ -1,6 +1,6 @@
 # tehAon · 7 Days to Die mods
 
-60 mods, 46,394 downloads on Nexus Mods and 7daystodiemods. Browse them with pictures at **[tehaon.github.io](https://tehaon.github.io/)**. Every download lives on [Nexus Mods](https://next.nexusmods.com/profile/tehAon) (and [7daystodiemods.com](https://7daystodiemods.com/profiles/kb654687) for some).
+61 mods, 46,476 downloads on Nexus Mods and 7daystodiemods. Browse them with pictures at **[tehaon.github.io](https://tehaon.github.io/)**. Every download lives on [Nexus Mods](https://next.nexusmods.com/profile/tehAon) (and [7daystodiemods.com](https://7daystodiemods.com/profiles/kb654687) for some).
 
 Join the tehAon Discord: test fixes before they ship, request mods or features, vote on what I build next, get bug help. All free: [discord.gg/DYCzCPSvwa](https://discord.gg/DYCzCPSvwa).
 
@@ -9,8 +9,8 @@ Join the tehAon Discord: test fixes before they ship, request mods or features, 
 _Players install nothing._
 
 - **Fuel On Demand** — Fuel Saver - Stop Fuel Waste - Forge and Campfire Auto Off (Server-Side) · v0.6.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11240) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-fuel-on-demand-burn-fuel-only-while-working) · 7,023 downloads
-- **Drone Automation Kit** — Junk Drones Do Your Chores (Server-Side) · v0.13.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11179) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-drone-automation-kit-junk-drones-do-your-chores) · 2,232 downloads
-- **Turret Resupply** — Auto Turrets Reload From Your Ammo Boxes (Server-Side) · v0.4.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12646) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-turret-resupply-turrets-reload-from-your-ammo-boxes) · 1,980 downloads
+- **Drone Automation Kit** — Junk Drones Do Your Chores (Server-Side) · v0.13.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11179) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-drone-automation-kit-junk-drones-do-your-chores) · 2,233 downloads
+- **Turret Resupply** — Auto Turrets Reload From Your Ammo Boxes (Server-Side) · v0.4.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12646) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-turret-resupply-turrets-reload-from-your-ammo-boxes) · 1,983 downloads
 - **Loot Magnet** — Loot That Collects Itself (Server-Side) · v1.4.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11536) · 935 downloads
 - **Mega Trees (25x)** — One Seed and the Wood of 25 (Server-Side) · v1.9.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11135) · 483 downloads
 - **SteadyFrame** — Horde-Night FPS and Performance (Server-Side) · v0.7.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11598) · 407 downloads
@@ -27,12 +27,12 @@ _Players install nothing._
 
 _Install it for yourself, any server._
 
-- **Nearby Storage** — Craft From Containers and QuickStack (Client-Side) · v0.32.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11251) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-nearby-storage-craft-from-containers-and-quick-stack-client-side) · 6,660 downloads
-- **POI Map** — Every POI Named and Searchable (Client-Side) · v0.13.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11339) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-poi-map-every-poi-named-and-searchable) · 1,532 downloads
+- **Nearby Storage** — Craft From Containers and QuickStack (Client-Side) · v0.32.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11251) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-nearby-storage-craft-from-containers-and-quick-stack-client-side) · 6,664 downloads
+- **POI Map** — Every POI Named and Searchable (Client-Side) · v0.13.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11339) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-poi-map-every-poi-named-and-searchable) · 1,535 downloads
 - **Autopilot** — Drive Walk or Fly to Your Waypoint (Client-Side) · v0.17.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13282) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-autopilot-drive-walk-or-fly-to-your-waypoint-client-side) · 973 downloads
-- **Auto Harvest** — Pick Up Crops as You Walk (Client-Side) · v0.4.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13173) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-harvest-pick-plants-as-you-walk-client-side) · 923 downloads
+- **Auto Harvest** — Pick Up Crops as You Walk (Client-Side) · v0.4.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13173) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-harvest-pick-plants-as-you-walk-client-side) · 925 downloads
 - **Auto Nailgun** — Hold It and Your Base Repairs and Upgrades Itself (Client-Side) · v0.5.4 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12050) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-nailgun-hold-it-and-your-base-repairs-and-upgrades-itself) · 899 downloads
-- **Control Panel** — Mod Settings and Hotkeys in One Screen (Client-Side) · v0.7.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11761) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-control-panel-every-mods-settings-and-hotkeys-in-one-screen) · 804 downloads
+- **Control Panel** — Mod Settings and Hotkeys in One Screen (Client-Side) · v0.7.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11761) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-control-panel-every-mods-settings-and-hotkeys-in-one-screen) · 805 downloads
 - **Robotic Turret Reload** — Reload Junk Turrets From Your Backpack (Client-Side) · v0.2.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13697) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-robotic-turret-reload-reload-junk-turrets-from-your-backpack-client-side) · 746 downloads
 - **Resource Vision** — Best Tool Harvest Resources and XP at a Glance (Client-Side) · v0.1.14 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13920) · [7daystodiemods](https://7daystodiemods.com/mods/resource-vision-best-tool-harvest-resources-and-xp-at-a-glance-client-side) · 546 downloads
 - **ScoutMap** — MiniMap That Knows the Buildings (Client-Side) · v0.4.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11729) · 519 downloads
@@ -42,13 +42,13 @@ _Install it for yourself, any server._
 - **Sound Radar** — See What You Cannot Hear (Client-Side) · v0.11.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11781) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-sound-radar-see-what-you-cannot-hear) · 356 downloads
 - **Quest Biome Indicator** — See the Biome Before You Take a Trader Quest (Client-Side) · v0.2.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11656) · 294 downloads
 - **Mod Finder** — Every Mod That Fits (Client-Side) · v0.1.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13257) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-mod-finder-every-mod-that-fits-client-side) · 290 downloads
-- **Auto Tools** — Mining Harvest Chop Salvage and Repair (Client-Side) · v1.0.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14356) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-tools-mining-harvest-chop-salvage-and-repair-client-side) · 205 downloads
-- **ProjectZ MasteryMark** — Know Which Books You Can Scrap (Client-Side) · v0.4.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12139) · 204 downloads
+- **Auto Tools** — Mining Harvest Chop Salvage and Repair (Client-Side) · v1.0.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14356) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-tools-mining-harvest-chop-salvage-and-repair-client-side) · 208 downloads
+- **ProjectZ MasteryMark** — Know Which Books You Can Scrap (Client-Side) · v0.4.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12139) · 205 downloads
+- **PoiMap Atlas** — Fullscreen World Map With POI and Waypoint Sidebar (Client-Side) · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14364) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-poimap-atlas-fullscreen-world-map-with-poi-and-waypoint-sidebar-client-side) · 200 downloads
 - **Build Drone** — Fly a Camera Drone Over Your Land Claim and Build From Above (Client-Side) · v0.2.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13699) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-build-drone-fly-a-camera-drone-over-your-land-claim-and-build-from-above-client-side) · 197 downloads
-- **PoiMap Atlas** — Fullscreen World Map With POI and Waypoint Sidebar (Client-Side) · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14364) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-poimap-atlas-fullscreen-world-map-with-poi-and-waypoint-sidebar-client-side) · 197 downloads
-- **Quick Tool Repair** — Repair Your Held Tool or Weapon From the R Wheel (Client-Side) · v1.0.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14358) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-quick-tool-repair-repair-your-held-tool-or-weapon-from-the-r-wheel-client-side) · 130 downloads
-- **Fuel Top-Off** — One Key Fuels the Whole Queue (Client-Side) · v0.2.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11759) · 98 downloads
-- **Auto Redeem Challenges** — Completed Challenges Pay Out Instantly (Client-Side) · v1.0.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14424) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-redeem-challenges-completed-challenges-pay-out-instantly-client-side) · 78 downloads
+- **Quick Tool Repair** — Repair Your Held Tool or Weapon From the R Wheel (Client-Side) · v1.0.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14358) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-quick-tool-repair-repair-your-held-tool-or-weapon-from-the-r-wheel-client-side) · 131 downloads
+- **Fuel Top-Off** — One Key Fuels the Whole Queue (Client-Side) · v0.2.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11759) · 99 downloads
+- **Auto Redeem Challenges** — Completed Challenges Pay Out Instantly (Client-Side) · v1.0.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14424) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-redeem-challenges-completed-challenges-pay-out-instantly-client-side) · 79 downloads
 
 ## Server + clients
 
@@ -56,16 +56,16 @@ _Everyone installs it._
 
 - **Accessory Slots** — More Things to Wear · v0.11.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12667) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-accessory-slots-more-things-to-wear) · 1,861 downloads
 - **Zipline** — Ride a Cable Between Buildings · v0.5.5 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12636) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-zipline-ride-a-cable-between-buildings) · 1,604 downloads
-- **Mobile Workstations** — Nomad Mobile Base Framework · v0.4.8 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13833) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-mobile-workstations-framework-server-and-client) · 1,533 downloads
-- **More Biomes** — Swamp and Desert Dunes Plus 12 Landmarks · v0.9.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12898) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-more-biomes-swamp-and-desert-dunes-plus-12-landmarks) · 1,436 downloads
-- **Hitch** — Towing Framework - Trailers Road Trains and Push Carts · v0.5.4 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13888) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-towing-framework-trailers-road-trains-and-push-carts-server-and-client) · 1,369 downloads
-- **Rigs** — Nomad Trailers and Road Trains - Mobile Base Workstations · v0.6.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13889) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-rigs-nomad-trailers-and-road-trains-mobile-base-workstations-server-and-client) · 1,348 downloads
-- **Boats** — Nomad Houseboat Mobile Base - Hovercraft and Rowboat · v0.6.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13815) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-boats-houseboat-hovercraft-and-rowboat-server-and-client) · 1,223 downloads
+- **Mobile Workstations** — Nomad Mobile Base Framework · v0.4.8 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13833) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-mobile-workstations-framework-server-and-client) · 1,535 downloads
+- **More Biomes** — Swamp and Desert Dunes Plus 12 Landmarks · v0.9.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12898) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-more-biomes-swamp-and-desert-dunes-plus-12-landmarks) · 1,440 downloads
+- **Hitch** — Towing Framework - Trailers Road Trains and Push Carts · v0.5.4 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13888) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-towing-framework-trailers-road-trains-and-push-carts-server-and-client) · 1,372 downloads
+- **Rigs** — Nomad Trailers and Road Trains - Mobile Base Workstations · v0.6.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13889) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-rigs-nomad-trailers-and-road-trains-mobile-base-workstations-server-and-client) · 1,352 downloads
+- **Boats** — Nomad Houseboat Mobile Base - Hovercraft and Rowboat · v0.6.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13815) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-boats-houseboat-hovercraft-and-rowboat-server-and-client) · 1,224 downloads
 - **Glider** — Jump Off Anything and Float Down Like a Parachute (Server and Client) · v0.4.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12668) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-glider-jump-off-anything-and-float-down) · 1,155 downloads
-- **Hitch for Bdub's Vehicles** — Tow Trailers With Bdub's Cars and Trucks · v0.2.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13924) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-bdubs-vehicles-tow-trailers-with-bdubs-cars-and-trucks-server-and-client) · 944 downloads
-- **Halloween Costumes** — Witch Sorcerer Scarecrow Ghost Mummy Cosmetic Skins (Server and Client) · v0.5.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13641) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-halloween-costumes-witch-sorcerer-scarecrow-ghost-mummy-cosmetic-skins-server-and-client) · 389 downloads
+- **Hitch for Bdub's Vehicles** — Tow Trailers With Bdub's Cars and Trucks · v0.2.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13924) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-bdubs-vehicles-tow-trailers-with-bdubs-cars-and-trucks-server-and-client) · 945 downloads
+- **Halloween Costumes** — Witch Sorcerer Scarecrow Ghost Mummy Cosmetic Skins (Server and Client) · v0.5.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13641) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-halloween-costumes-witch-sorcerer-scarecrow-ghost-mummy-cosmetic-skins-server-and-client) · 391 downloads
 - **Jeweler** — Craft Jewelry Rings Necklaces and Bracelets Worn on Your Character (Server and Client) · v0.1.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13726) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-jeweler-craft-jewelry-rings-necklaces-and-bracelets-worn-on-your-character-server-and-client) · 358 downloads
-- **Hitch for Vehicle Madness** — Tow Trailers With Cars Trucks Buses and Semis · v0.1.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14158) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-vehicle-madness-tow-trailers-with-cars-trucks-buses-and-semis-server-and-client) · 347 downloads
+- **Hitch for Vehicle Madness** — Tow Trailers With Cars Trucks Buses and Semis · v0.1.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14158) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-vehicle-madness-tow-trailers-with-cars-trucks-buses-and-semis-server-and-client) · 352 downloads
 - **Hitch for Vehicle Additions** — Tow Trailers With Cars Trucks Buses and Semis · v0.1.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14054) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-vehicle-additions-tow-trailers-with-cars-trucks-buses-and-semis-server-and-client) · 262 downloads
 - **The Cure** — Undead Legacy Vaccine Quest · v0.3.5 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14097) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-the-cure-undead-legacy-vaccine-quest) · 217 downloads
 - **Skins** — Cosmetics Framework - Custom Outfits in the Wardrobe (Server and Client) · v0.5.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14218) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-skins-cosmetics-framework-custom-outfits-in-the-wardrobe-server-and-client) · 161 downloads
@@ -74,15 +74,16 @@ _Everyone installs it._
 - **Would You Rather** — Pick Your Poison (Server and Client) · v0.3.4 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12869) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-would-you-rather-pick-your-poison-server-and-client) · 102 downloads
 - **Fall Outfits** — Autumn Sweater Skirt and Flat Cap Cosmetic Skins (Server and Client) · v0.7.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14219) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-fall-outfits-autumn-sweater-skirt-and-flat-cap-cosmetic-skins-server-and-client) · 85 downloads
 - **Thanksgiving Costumes** — Turkey Pilgrim Harvest King Queen Cosmetic Skins (Server and Client) · v0.5.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14224) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-thanksgiving-costumes-turkey-pilgrim-harvest-king-queen-cosmetic-skins-server-and-client) · 78 downloads
-- **Modern Home** — Modern Furniture and Decor with Working Mirrors · v1.0.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14445) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-modern-home-modern-furniture-and-decor-with-working-mirrors) · 38 downloads
-- **Place Anything** — Put Any Item on Tables and Shelves as Decor · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14447) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-place-anything-put-any-item-on-tables-and-shelves-as-decor) · 30 downloads
-- **Missing Shapes** — Roof Fillers and Chimney Parts · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14446) · [7daystodiemods](https://7daystodiemods.com/mods/missing-shapes-roof-fillers-and-chimney-parts) · 27 downloads
+- **Modern Home** — Modern Furniture and Decor with Working Mirrors · v1.0.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14445) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-modern-home-modern-furniture-and-decor-with-working-mirrors) · 57 downloads
+- **Place Anything** — Put Any Item on Tables and Shelves as Decor · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14447) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-place-anything-put-any-item-on-tables-and-shelves-as-decor) · 41 downloads
+- **Missing Shapes** — Roof Fillers and Chimney Parts · v1.1.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14446) · [7daystodiemods](https://7daystodiemods.com/mods/missing-shapes-roof-fillers-and-chimney-parts) · 32 downloads
+- **Deep Vault** — Infinite Storage You Can Open Anywhere · v1.0.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14453) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-deep-vault-infinite-storage-you-can-open-anywhere) · 0 downloads
 
 ## Either side
 
 _Works on the server or on your own client._
 
-- **Vanilla Fixes** — Nineteen Base-Game Bugs Patched · v1.9.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12332) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-vanilla-fixes-nineteen-base-game-bugs-patched) · 517 downloads
+- **Vanilla Fixes** — Nineteen Base-Game Bugs Patched · v1.9.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12332) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-vanilla-fixes-nineteen-base-game-bugs-patched) · 518 downloads
 
 ## Unreleased
 
