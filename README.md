@@ -1,6 +1,6 @@
 # tehAon · 7 Days to Die and Palworld mods
 
-70 mods, 64,865 downloads on Nexus Mods and 7daystodiemods. Browse them with pictures at **[tehaon.github.io](https://tehaon.github.io/)**. Every download lives on [Nexus Mods](https://next.nexusmods.com/profile/tehAon) (and [7daystodiemods.com](https://7daystodiemods.com/profiles/kb654687) for some).
+70 mods, 64,872 downloads on Nexus Mods and 7daystodiemods. Browse them with pictures at **[tehaon.github.io](https://tehaon.github.io/)**. Every download lives on [Nexus Mods](https://next.nexusmods.com/profile/tehAon) (and [7daystodiemods.com](https://7daystodiemods.com/profiles/kb654687) for some).
 
 Join the tehAon Discord: test fixes before they ship, request mods or features, vote on what I build next, get bug help. All free: [discord.gg/DYCzCPSvwa](https://discord.gg/DYCzCPSvwa).
 
@@ -12,7 +12,7 @@ Join the tehAon Discord: test fixes before they ship, request mods or features, 
 
 _Players install nothing._
 
-- **Fuel On Demand** — Fuel Saver - Stop Fuel Waste - Forge and Campfire Auto Off (Server-Side) · v0.6.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11240) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-fuel-on-demand-burn-fuel-only-while-working) · 7,722 downloads
+- **Fuel On Demand** — Fuel Saver - Stop Fuel Waste - Forge and Campfire Auto Off (Server-Side) · v0.6.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11240) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-fuel-on-demand-burn-fuel-only-while-working) · 7,723 downloads
 - **Drone Automation Kit** — Junk Drones Do Your Chores (Server-Side) · v0.14.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11179) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-drone-automation-kit-junk-drones-do-your-chores) · 2,631 downloads
 - **Turret Resupply** — Auto Turrets Reload From Your Ammo Boxes (Server-Side) · v0.4.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12646) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-turret-resupply-turrets-reload-from-your-ammo-boxes) · 2,367 downloads
 - **Loot Magnet** — Loot That Collects Itself (Server-Side) · v1.5.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11536) · 1,188 downloads
@@ -32,10 +32,10 @@ _Players install nothing._
 
 _Install it for yourself, any server._
 
-- **Nearby Storage** — Craft From Containers and QuickStack (Client-Side) · v0.34.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11251) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-nearby-storage-craft-from-containers-and-quick-stack-client-side) · 8,046 downloads
+- **Nearby Storage** — Craft From Containers and QuickStack (Client-Side) · v0.34.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11251) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-nearby-storage-craft-from-containers-and-quick-stack-client-side) · 8,047 downloads
 - **POI Map** — Every POI Named and Searchable (Client-Side) · v0.14.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11339) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-poi-map-every-poi-named-and-searchable) · 1,916 downloads
 - **Autopilot** — Drive Walk or Fly to Your Waypoint (Client-Side) · v0.17.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13282) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-autopilot-drive-walk-or-fly-to-your-waypoint-client-side) · 1,293 downloads
-- **Auto Harvest** — Pick Up Crops as You Walk (Client-Side) · v0.4.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13173) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-harvest-pick-plants-as-you-walk-client-side) · 1,169 downloads
+- **Auto Harvest** — Pick Up Crops as You Walk (Client-Side) · v0.4.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13173) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-harvest-pick-plants-as-you-walk-client-side) · 1,170 downloads
 - **Robotic Turret Reload** — Reload Junk Turrets From Your Backpack (Client-Side) · v0.2.3 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13697) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-robotic-turret-reload-reload-junk-turrets-from-your-backpack-client-side) · 1,034 downloads
 - **Auto Nailgun** — Hold It and Your Base Repairs and Upgrades Itself (Client-Side) · v0.5.4 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12050) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-auto-nailgun-hold-it-and-your-base-repairs-and-upgrades-itself) · 948 downloads
 - **Control Panel** — Mod Settings and Hotkeys in One Screen (Client-Side) · v0.7.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/11761) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-control-panel-every-mods-settings-and-hotkeys-in-one-screen) · 926 downloads
@@ -66,13 +66,13 @@ _Everyone installs it._
 - **Zipline** — Ride a Cable Between Buildings · v0.5.7 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12636) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-zipline-ride-a-cable-between-buildings) · 1,937 downloads
 - **More Biomes** — Mountains - Swamp - Crocodiles - 17 Landmark POIs · v0.12.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12898) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-more-biomes-swamp-and-desert-dunes-plus-12-landmarks) · 1,836 downloads
 - **Boats** — Nomad Houseboat Mobile Base - Hovercraft and Rowboat · v0.6.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13815) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-boats-houseboat-hovercraft-and-rowboat-server-and-client) · 1,651 downloads
-- **Deep Vault** — Infinite Storage You Can Open Anywhere · v1.3.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14453) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-deep-vault-infinite-storage-you-can-open-anywhere) · 1,442 downloads
+- **Deep Vault** — Infinite Storage You Can Open Anywhere · v1.3.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14453) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-deep-vault-infinite-storage-you-can-open-anywhere) · 1,444 downloads
 - **Hitch for Bdub's Vehicles** — Tow Trailers With Bdub's Cars and Trucks · v0.2.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13924) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-bdubs-vehicles-tow-trailers-with-bdubs-cars-and-trucks-server-and-client) · 1,307 downloads
 - **Glider** — Jump Off Anything and Float Down Like a Parachute (Server and Client) · v0.5.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12668) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-glider-jump-off-anything-and-float-down) · 1,281 downloads
 - **Modern Home** — Modern Furniture and Decor with Working Mirrors · v1.0.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14445) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-modern-home-modern-furniture-and-decor-with-working-mirrors) · 1,095 downloads
 - **Hitch for Vehicle Madness** — Tow Trailers With Cars Trucks Buses and Semis · v0.1.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14158) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-vehicle-madness-tow-trailers-with-cars-trucks-buses-and-semis-server-and-client) · 784 downloads
 - **Jeweler** — Craft Jewelry Rings Necklaces and Bracelets Worn on Your Character (Server and Client) · v0.1.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13726) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-jeweler-craft-jewelry-rings-necklaces-and-bracelets-worn-on-your-character-server-and-client) · 472 downloads
-- **Halloween Costumes** — Witch Sorcerer Scarecrow Ghost Mummy Cosmetic Skins (Server and Client) · v0.5.4 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13641) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-halloween-costumes-witch-sorcerer-scarecrow-ghost-mummy-cosmetic-skins-server-and-client) · 454 downloads
+- **Halloween Costumes** — Witch Sorcerer Scarecrow Ghost Mummy Cosmetic Skins (Server and Client) · v0.5.4 · [Nexus](https://www.nexusmods.com/7daystodie/mods/13641) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-halloween-costumes-witch-sorcerer-scarecrow-ghost-mummy-cosmetic-skins-server-and-client) · 455 downloads
 - **Duke's Casino Resort** — Living Desert Casino with Staff and Gamblers · v1.0.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14554) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-dukes-casino-resort-living-desert-casino-with-staff-and-gamblers) · 407 downloads
 - **Hitch for Vehicle Additions** — Tow Trailers With Cars Trucks Buses and Semis · v0.1.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14054) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-hitch-for-vehicle-additions-tow-trailers-with-cars-trucks-buses-and-semis-server-and-client) · 396 downloads
 - **Place Anything** — Put Any Item on Tables and Shelves as Decor · v1.1.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14447) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-place-anything-put-any-item-on-tables-and-shelves-as-decor) · 379 downloads
@@ -93,7 +93,7 @@ _Works on the server or on your own client._
 
 - **Vanilla Fixes** — Twenty-one Base-Game Bugs Patched · v1.11.0 · [Nexus](https://www.nexusmods.com/7daystodie/mods/12332) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-vanilla-fixes-twenty-one-base-game-bugs-patched) · 652 downloads
 - **Lean Hitboxes** — More FPS in Big Hordes · v1.0.1 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14575) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-lean-hitboxes-more-fps-in-big-hordes) · 624 downloads
-- **Trader Jobs** — Multiple Quests (Client or Server) · v1.2.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14694) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-trader-jobs-multiple-quests-client-or-server) · 619 downloads
+- **Trader Jobs** — Multiple Quests (Client or Server) · v1.2.2 · [Nexus](https://www.nexusmods.com/7daystodie/mods/14694) · [7daystodiemods](https://7daystodiemods.com/mods/tehaons-trader-jobs-multiple-quests-client-or-server) · 620 downloads
 
 ## Palworld
 
@@ -120,14 +120,20 @@ _In progress. Nothing to download yet._
 - **Field Gear** — Hands-Free Lights for Accessory Slots · 7 Days to Die
 - **Focus** — Live Goal Coach and XP Meter · 7 Days to Die
 - **Full Scale RWG** — Our Own World Generator · 7 Days to Die
+- **Homestead** — A Farming Rewrite · 7 Days to Die
 - **Horde Path** — See How Zombies Will Reach You · 7 Days to Die
 - **Inked** — Comic-Book Ink Look · 7 Days to Die
+- **Live POIs** — No Spawn Triggers · 7 Days to Die
 - **Master Station** — Put Your Spare Workstations to Work · 7 Days to Die
 - **Mod Profiles** — Switch Mod Sets From the Options Screen · 7 Days to Die
+- **PalCraftChain** — Craft the Missing Parts Too · Palworld
 - **Party Claims** — Shared Land Claims · 7 Days to Die
 - **Photo Studio** — Photo Mode · 7 Days to Die
 - **Quest Reset Guard** — No More Quit-and-Rejoin Quest Farming · 7 Days to Die
+- **Rewired** — Salvage Lights, TVs and Computers · 7 Days to Die
+- **Salvage Yard** — Strip Wrecked Cars Part by Part · 7 Days to Die
 - **Sandbox Tuner** · 7 Days to Die
+- **Security Shutters** — Roller Shutters, Garage Doors and a Lockdown Panel · 7 Days to Die
 - **Sorting Box** — A Storage Box That Sorts · 7 Days to Die
 - **Storage Portal** · 7 Days to Die
 - **Storefront** — A Real Vending Machine Economy · 7 Days to Die

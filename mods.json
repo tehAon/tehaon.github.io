@@ -9,9 +9,9 @@
    "tagline": "Craft From Containers and QuickStack (Client-Side)",
    "summary": "Craft from storage containers, quick stack and fetch \u2014 client-side, nothing to install on the server (EAC off). The crafting window counts nearby boxes as your backpack, and Craft pulls what it needs. One key stashes your haul into every box around you; another fetches back exactly what you're short of. Formerly Stash n' Fetch.",
    "version": "0.34.0",
-   "downloads": 8046,
+   "downloads": 8047,
    "nexus_downloads": 4248,
-   "modsite_downloads": 3798,
+   "modsite_downloads": 3799,
    "endorsements": 87,
    "category": "Crafting",
    "created": "2026-07-13",
@@ -30,8 +30,8 @@
    "tagline": "Fuel Saver - Stop Fuel Waste - Forge and Campfire Auto Off (Server-Side)",
    "summary": "Forges, campfires and chem stations burn fuel only while they are actually working. No overburn on the last item, the fire goes out when the craft queue empties, and a jammed station goes dark until you make room. Leftover fuel is kept. Empty stations still burn for heat. Server-side only; players install nothing.",
    "version": "0.6.3",
-   "downloads": 7722,
-   "nexus_downloads": 5693,
+   "downloads": 7723,
+   "nexus_downloads": 5694,
    "modsite_downloads": 2029,
    "endorsements": 155,
    "category": "Crafting",
@@ -261,9 +261,9 @@
    "tagline": "Infinite Storage You Can Open Anywhere",
    "summary": "Your own vault with no bottom, opened with a hotkey (Home) anywhere: Stash all and keep looting. Make more vaults with names and share them with the allies you pick. One slot per kind of item with a count; gear keeps its quality and mods. Kept by the server, saved with your world. Server and every client, game 3.2-3.5, EAC off.",
    "version": "1.3.0",
-   "downloads": 1442,
-   "nexus_downloads": 1065,
-   "modsite_downloads": 377,
+   "downloads": 1444,
+   "nexus_downloads": 1066,
+   "modsite_downloads": 378,
    "endorsements": 27,
    "category": "Gameplay",
    "created": "2026-12-11",
@@ -365,14 +365,14 @@
    "name": "Auto Harvest",
    "tagline": "Pick Up Crops as You Walk (Client-Side)",
    "summary": "Client-side, works on any server. Walk past a plant and it gets picked: hold R with fists or a knife to switch it on, and goldenrod, cotton and the rest are picked as you walk - your own crops too if you say so. Your swing speed, your stamina, your bags. Leaves other players' claims alone. Control Panel support. Game 2.6, 3.2-3.4, EAC off.",
-   "version": "0.4.2",
-   "downloads": 1169,
+   "version": "0.4.3",
+   "downloads": 1170,
    "nexus_downloads": 947,
-   "modsite_downloads": 222,
+   "modsite_downloads": 223,
    "endorsements": 17,
    "category": "Gameplay",
    "created": "2026-10-14",
-   "updated": "2026-12-24",
+   "updated": "2027-01-02",
    "install": "client",
    "picture_url": "https://staticdelivery.nexusmods.com/mods/1059/images/13173/13173-1791992595-1991269368.png",
    "nexus_url": "https://www.nexusmods.com/7daystodie/mods/13173",
@@ -555,8 +555,8 @@
    "tagline": "Multiple Quests (Client or Server)",
    "summary": "See all of a trader's jobs in one window with map, house picture and rewards, and take as many as you like. Works from your own game on servers that do not have it; server owners can set a limit. One download, game 3.2-3.5, EAC off.",
    "version": "1.2.2",
-   "downloads": 619,
-   "nexus_downloads": 379,
+   "downloads": 620,
+   "nexus_downloads": 380,
    "modsite_downloads": 240,
    "endorsements": 9,
    "category": "Gameplay",
@@ -807,8 +807,8 @@
    "tagline": "Witch Sorcerer Scarecrow Ghost Mummy Cosmetic Skins (Server and Client)",
    "summary": "Seven Halloween outfits in the game's own Cosmetics window, for male and female characters: a Witch or Sorcerer, plus Scary and Cute versions of the Scarecrow, Ghost and Mummy. Cosmetic only. Needs Skins - Cosmetics Framework. Server and every client, EAC off.",
    "version": "0.5.4",
-   "downloads": 454,
-   "nexus_downloads": 273,
+   "downloads": 455,
+   "nexus_downloads": 274,
    "modsite_downloads": 181,
    "endorsements": 9,
    "category": "Visuals",
@@ -1546,6 +1546,14 @@
    "summary": "A new world generator behind the game's own world-generation screen, for every map size from vanilla 6K up to 128K. Meant to take over RWG Islands and More Biomes' world painting later. Early working build."
   },
   {
+   "dir": "Homestead",
+   "game": "7dtd",
+   "name": "Homestead",
+   "tagline": "A Farming Rewrite",
+   "install": "both",
+   "summary": "Soil with water and fertility, crops that grow by progress and pay you back for good care, and crop rotation. Adds sprinklers, a seed bank for breeding better seeds, greenhouse glass, and farmhouse meals. Weeds, pests and trampling are there too, but off until you want them."
+  },
+  {
    "dir": "HordePath",
    "game": "7dtd",
    "name": "Horde Path",
@@ -1562,6 +1570,14 @@
    "summary": "Draws the game like a comic book: black outlines, painted textures, flat comic plants, stepped light and pen strokes in the shadows. One key turns it on and off. Test build."
   },
   {
+   "dir": "LivePOIs",
+   "game": "7dtd",
+   "name": "Live POIs",
+   "tagline": "No Spawn Triggers",
+   "install": "server",
+   "summary": "Buildings are already populated when you arrive. Some zombies wander, the rest sleep, and they react only to what they see, hear or feel, so nothing spawns in behind you. An early prototype."
+  },
+  {
    "dir": "MasterStation",
    "game": "7dtd",
    "name": "Master Station",
@@ -1576,6 +1592,14 @@
    "tagline": "Switch Mod Sets From the Options Screen",
    "install": "client",
    "summary": "Mod profiles on the game's own Options screen: pick a profile, switch mods on and off, and restart into it with one button. Worlds remember the mods they ran with and warn before loading without them."
+  },
+  {
+   "dir": "PalCraftChain",
+   "game": "palworld",
+   "name": "PalCraftChain",
+   "tagline": "Craft the Missing Parts Too",
+   "install": "client",
+   "summary": "When an order at a base station is short of materials, the missing parts are queued at other stations in the same base that can make them, all the way down the recipe."
   },
   {
    "dir": "PartyClaims",
@@ -1602,12 +1626,36 @@
    "summary": "Quitting during a trader quest and activating it again no longer rebuilds the POI with fresh loot and sleepers. The quest picks up where you left off: looted containers stay looted and cleared rooms stay cleared."
   },
   {
+   "dir": "Rewired",
+   "game": "7dtd",
+   "name": "Rewired",
+   "tagline": "Salvage Lights, TVs and Computers",
+   "install": "server",
+   "summary": "Break a light, TV or computer with a wrench, ratchet or impact driver and get one you can place at home, wire to power and switch on and off. 218 fixtures. Created for ProjectZ, based on ideas from K3FYR and BlackRabbitMsk; works without ProjectZ too."
+  },
+  {
+   "dir": "SalvageYard",
+   "game": "7dtd",
+   "name": "Salvage Yard",
+   "tagline": "Strip Wrecked Cars Part by Part",
+   "install": "both",
+   "summary": "Pull the parts off a wrecked car one at a time instead of smashing it for scrap. The goal is to repair and restore vehicles with the parts you save. An early test build."
+  },
+  {
    "dir": "SandboxTuner",
    "game": "7dtd",
    "name": "Sandbox Tuner",
    "tagline": "",
    "install": null,
    "summary": "Turns the numbers a modpack baked into its XML into real sandbox options and an admin-editable config file, so a server owner can retune a pack without editing it. Early prototype."
+  },
+  {
+   "dir": "SecurityShutters",
+   "game": "7dtd",
+   "name": "Security Shutters",
+   "tagline": "Roller Shutters, Garage Doors and a Lockdown Panel",
+   "install": "both",
+   "summary": "Powered steel shutters for windows, roll-up security doors and modern garage doors in four finishes. Open each one by hand or wire it up, and close every one in your land claim at once from the Lockdown Panel."
   },
   {
    "dir": "SortingBox",
