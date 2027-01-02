@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="3 mods for Palworld by tehAon: 1,338 downloads on Nexus Mods. Search, map and collecting tools you install for yourself.">
+<link rel="canonical" href="https://tehaon.github.io/palworld/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tehaon.github.io/palworld/">
+<meta property="og:title" content="tehAon · Palworld mods">
+<meta property="og:description" content="3 mods for Palworld by tehAon: 1,338 downloads on Nexus Mods. Search, map and collecting tools you install for yourself.">
+<meta property="og:image" content="https://tehaon.github.io/img/palworld-6228.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191713">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191713'/%3E%3Cpath d='M9 8h14v5h-4.5v12h-5V13H9z' fill='%23F0A53C'/%3E%3C/svg%3E">
+<title>tehAon · Palworld mods</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Big+Shoulders+Stencil+Display:wght@700;800&family=Big+Shoulders+Display:wght@700;800&family=Martian+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --ground: #EEE7DA;
+  --surface: #F8F4EC;
+  --raised: #FFFFFF;
+  --line: #D6CBB6;
+  --ink: #221E17;
+  --muted: #6A604F;
+  --amber: #F0A53C;
+  --amber-ink: #97570A;
+  --on-amber: #1C1406;
+  --teal: #2F7466;
+  --teal-bg: #DCEAE4;
+  --amber-bg: #F7E3C2;
+  --plain-bg: #E6DFD0;
+  --shadow: 0 1px 0 rgba(60, 45, 20, .06), 0 8px 24px -14px rgba(60, 45, 20, .35);
+  --display: "Big Shoulders Stencil Display", "Big Shoulders Display", Impact, "Arial Narrow", sans-serif;
+  --title: "Big Shoulders Display", Impact, "Arial Narrow", sans-serif;
+  --sans: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --mono: "Martian Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #191713; --surface: #221F19; --raised: #2A261F; --line: #3B342A;
+    --ink: #ECE4D6; --muted: #A89E8C; --amber-ink: #F0A53C;
+    --teal: #8CC5B6; --teal-bg: #1F302B; --amber-bg: #3A2A12; --plain-bg: #2E2A22;
+    --shadow: 0 1px 0 rgba(0, 0, 0, .3), 0 10px 30px -16px rgba(0, 0, 0, .8);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #191713; --surface: #221F19; --raised: #2A261F; --line: #3B342A;
+  --ink: #ECE4D6; --muted: #A89E8C; --amber-ink: #F0A53C;
+  --teal: #8CC5B6; --teal-bg: #1F302B; --amber-bg: #3A2A12; --plain-bg: #2E2A22;
+  --shadow: 0 1px 0 rgba(0, 0, 0, .3), 0 10px 30px -16px rgba(0, 0, 0, .8);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+/* `hidden` is only a browser default, and any author display: outranks it. Cards are display: flex,
+   so without this the filters and the search flag cards hidden and every one stays on screen. */
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 15px/1.55 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1240px; margin-inline: auto; padding-inline: clamp(16px, 4vw, 40px); }
+
+/* masthead */
+.mast { border-bottom: 1px solid var(--line); padding-block: clamp(28px, 6vw, 64px) 28px; }
+.mast-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 48px; align-items: end; }
+.eyebrow { font: 500 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+.wordmark {
+  font: 800 clamp(72px, 14vw, 168px)/.82 var(--display);
+  letter-spacing: -.01em; margin: 0; color: var(--ink);
+}
+.wordmark b { color: var(--amber); font-weight: inherit; }
+.lede { font-size: clamp(16px, 1.9vw, 19px); line-height: 1.5; max-width: 34em; margin: 22px 0 0; text-wrap: pretty; }
+.tally { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 22px 0 0; padding: 0; list-style: none;
+  font: 500 12px/1.4 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.tally strong { color: var(--ink); font-weight: 500; }
+.tally .split { opacity: .75; }
+.elsewhere { display: grid; gap: 8px; min-width: 15rem; }
+.elsewhere a {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 11px 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
+  text-decoration: none; font-weight: 600; font-size: 14px;
+}
+.elsewhere a span { font: 400 11px/1 var(--mono); color: var(--muted); }
+.elsewhere a:hover { border-color: var(--amber); }
+.elsewhere a.discord { background: var(--amber); border-color: var(--amber); color: var(--on-amber); }
+.elsewhere a.discord span { color: var(--on-amber); opacity: .75; }
+
+/* games: picture tiles on the home page, tabs on each game's page */
+.tiles, .tabs { max-width: 1240px; margin-inline: auto; padding-inline: clamp(16px, 4vw, 40px); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 36px; }
+.tiles a { display: grid; grid-template-columns: 132px minmax(0, 1fr); column-gap: 16px; align-content: center;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; text-decoration: none; }
+.tiles a:hover { border-color: var(--amber); }
+.tiles img { grid-row: 1 / 3; width: 100%; height: 100%; min-height: 92px; object-fit: cover; display: block; }
+.tiles strong { font: 800 30px/1 var(--title); align-self: end; }
+.tiles span { font: 500 11.5px/1.4 var(--mono); color: var(--muted); padding: 6px 12px 0 0; align-self: start; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-bottom: clamp(24px, 4vw, 44px); }
+.tabs a { padding: 8px 0; font-weight: 600; text-decoration: none; border-bottom: 2px solid transparent; }
+.tabs a span { font: 500 11px/1 var(--mono); color: var(--muted); margin-left: 3px; }
+.tabs a:hover { border-color: var(--line); }
+.tabs a[aria-current] { border-color: var(--amber); }
+
+/* toolbar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--ground);
+  border-bottom: 1px solid var(--line); }
+.bar-inner { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font: 500 12px/1 var(--mono); letter-spacing: .02em; color: var(--ink); cursor: pointer;
+  background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px;
+}
+.chip span { color: var(--muted); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.chip:hover { border-color: var(--muted); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--ground); border-color: var(--ink); }
+.chip[aria-pressed="true"] span { color: var(--ground); opacity: .7; }
+.bar-right { display: flex; gap: 8px; margin-left: auto; flex-wrap: wrap; }
+.bar input, .bar select {
+  font: 400 14px/1 var(--sans); color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; min-width: 0;
+}
+.bar input { width: 14rem; max-width: 100%; }
+.count { font: 500 11px/1 var(--mono); color: var(--muted); letter-spacing: .08em; text-transform: uppercase;
+  padding-block: 22px 14px; margin: 0; }
+
+/* grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 22px;
+  padding-block: 0 56px; }
+.mod { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); transition: border-color .15s, transform .15s; }
+.mod:hover { border-color: var(--amber); transform: translateY(-2px); }
+.shot { display: block; aspect-ratio: 16 / 9; max-width: 100%; background: var(--plain-bg); overflow: hidden; }
+.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.body { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 18px; flex: 1; }
+.labels { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.side, .cat, .game { font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase;
+  padding: 5px 8px; border-radius: 4px; }
+.side-server { background: var(--teal-bg); color: var(--teal); }
+.side-client { background: var(--plain-bg); color: var(--ink); }
+.side-both { background: var(--amber-bg); color: var(--amber-ink); }
+.side-either { background: var(--plain-bg); color: var(--muted); }
+.cat { color: var(--muted); padding-inline: 2px; }
+.game { background: var(--ink); color: var(--ground); }
+.mod h3 { font: 800 30px/1 var(--title); letter-spacing: .005em; margin: 2px 0 0; text-wrap: balance; }
+.mod h3 a { text-decoration: none; }
+.mod h3 a:hover { color: var(--amber-ink); }
+.tagline { margin: -4px 0 0; font-weight: 600; font-size: 14.5px; color: var(--amber-ink); text-wrap: balance; }
+.summary { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.stats { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 8px;
+  margin: auto 0 0; padding-top: 12px; border-top: 1px dashed var(--line); }
+.stats dt { font: 400 9.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.stats dd { margin: 5px 0 0; font: 500 12px/1 var(--mono); font-variant-numeric: tabular-nums; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { display: inline-flex; align-items: center; padding: 9px 14px; border-radius: 7px; font-weight: 600;
+  font-size: 13.5px; text-decoration: none; background: var(--amber); color: var(--on-amber);
+  border: 1px solid var(--amber); }
+.btn:hover { filter: brightness(1.06); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--muted); filter: none; }
+.empty { padding-block: 40px; color: var(--muted); }
+
+/* unreleased: dashed, flat, no picture, so it can never be mistaken for something to download */
+.chip-wip { border-style: dashed; }
+.mod.wip { background: transparent; border-style: dashed; box-shadow: none; }
+.mod.wip:hover { border-color: var(--muted); transform: none; }
+.wip .shot { aspect-ratio: 16 / 5; display: grid; place-items: center; border-bottom: 1px dashed var(--line);
+  background: repeating-linear-gradient(-45deg, var(--plain-bg) 0 12px, transparent 12px 24px); }
+.wip .shot span { font: 800 24px/1 var(--display); letter-spacing: .14em; text-transform: uppercase;
+  color: var(--muted); background: var(--ground); border: 2px solid currentColor; border-radius: 4px;
+  padding: 7px 14px 5px; transform: rotate(-3deg); }
+.side-unreleased { color: var(--amber-ink); box-shadow: inset 0 0 0 1px currentColor; }
+.wip .actions { align-items: center; justify-content: space-between; margin-top: auto; padding-top: 12px;
+  border-top: 1px dashed var(--line); }
+.note { font: 500 10.5px/1.3 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+/* footer */
+.foot { border-top: 1px solid var(--line); padding-block: 36px 48px; }
+.foot-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px 56px; }
+.foot h2 { font: 800 34px/1 var(--display); margin: 0 0 10px; }
+.foot p { margin: 0 0 10px; max-width: 36em; }
+.foot .fine { color: var(--muted); font-size: 13px; }
+.foot .hub img { display: block; width: 100%; height: auto; border-radius: 8px; margin: 4px 0 12px; }
+.foot a { color: var(--amber-ink); font-weight: 600; }
+
+@media (max-width: 760px) {
+  .mast-grid, .foot-grid { grid-template-columns: minmax(0, 1fr); }
+  .elsewhere { min-width: 0; }
+  .bar { position: static; }
+  .bar-right { margin-left: 0; width: 100%; }
+  .bar input { flex: 1; width: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .mod { transition: none; } .mod:hover { transform: none; } }
+</style>
+</head>
+<body>
+<header class="mast">
+  <nav class="tabs" aria-label="Games"><a href="../">All games <span>70</span></a><a href="../7dtd/">7 Days to Die <span>67</span></a><a href="../palworld/" aria-current="page">Palworld <span>3</span></a></nav>
+  <div class="wrap mast-grid">
+    <div>
+      <p class="eyebrow">Palworld mods</p>
+      <h1 class="wordmark">teh<b>A</b>on</h1>
+      <p class="lede">Find any Pal in any box, see every chest and alpha on the map, and pick up the effigies you missed. UE4SS mods you install for yourself.</p>
+      <ul class="tally">
+        <li><strong>3</strong> mods</li>
+        <li><strong>1,338</strong> downloads <span class="split">on Nexus Mods</span></li>
+        <li><strong>16</strong> endorsements</li>
+        
+        <li>checked 2027-01-02</li>
+      </ul>
+    </div>
+    <nav class="elsewhere" aria-label="tehAon elsewhere">
+      <a href="https://next.nexusmods.com/profile/tehAon" rel="noopener">Nexus Mods <span>profile →</span></a>
+      
+      <a href="https://www.youtube.com/@tehAon" rel="noopener">YouTube <span>new mods weekly →</span></a>
+      <a class="discord" href="https://discord.gg/DYCzCPSvwa" rel="noopener">Discord <span>test · request · vote →</span></a>
+    </nav>
+  </div>
+  
+</header>
+
+<div class="bar">
+  <div class="wrap bar-inner">
+    <div class="chips" role="group" aria-label="Filter mods">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span>3</span></button>
+      <button type="button" class="chip" data-filter="client" aria-pressed="false">Client <span>3</span></button>
+    </div>
+    <div class="bar-right">
+      <input id="q" type="search" placeholder="Search: map, box, effigy…" autocomplete="off" aria-label="Search mods">
+      <select id="sort" aria-label="Sort mods">
+        <option value="dl">Most downloaded</option>
+        <option value="updated">Recently updated</option>
+        <option value="created">Newest</option>
+        <option value="name">A to Z</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="count" id="count" aria-live="polite">3 mods · most downloaded first</p>
+  <div class="grid" id="grid">
+<article class="mod" data-install="client" data-dl="607" data-updated="2026-12-26" data-created="2026-12-15" data-rank="0" data-name="paleffigyrun" data-text="paleffigyrun collect every effigy with one key (client-side) every lifmunk effigy you are missing, claimed with one key. f7 twice: on your own world all 407 on the main map are picked up from where you stand in a few seconds. as a guest it jumps you to effigies that are not loaded yet, then back. client-only ue4ss lua mod, nothing to install on the host. max the statue of power. gameplay palworld">
+  <a class="shot" href="https://www.nexusmods.com/palworld/mods/6228" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../img/palworld-6228.webp" alt="" loading="lazy" decoding="async" width="720" height="405"></a>
+  <div class="body">
+    <div class="labels"><span class="side side-client" title="Install it for yourself, any server">Client</span><span class="cat">Gameplay</span></div>
+    <h3><a href="https://www.nexusmods.com/palworld/mods/6228" rel="noopener">PalEffigyRun</a></h3>
+    <p class="tagline">Collect Every Effigy With One Key (Client-Side)</p>
+    <p class="summary">Every Lifmunk effigy you are missing, claimed with one key. F7 twice: on your own world all 407 on the main map are picked up from where you stand in a few seconds. As a guest it jumps you to effigies that are not loaded yet, then back. Client-only UE4SS Lua mod, nothing to install on the host. Max the Statue of Power.</p>
+    <dl class="stats">
+      <div><dt>Version</dt><dd>1.1.0</dd></div>
+      <div><dt>Downloads</dt><dd title="607 on Nexus Mods">607</dd></div>
+      <div><dt>Endorsed</dt><dd>9</dd></div>
+      <div><dt>Updated</dt><dd>2026-12-26</dd></div>
+    </dl>
+    <div class="actions"><a class="btn" href="https://www.nexusmods.com/palworld/mods/6228" rel="noopener">Nexus Mods</a></div>
+  </div>
+</article>
+<article class="mod" data-install="client" data-dl="584" data-updated="2026-12-21" data-created="2026-12-20" data-rank="1" data-name="lodestone" data-text="lodestone map compass and world icons for every chest effigy and alpha (client-side) client-side. every chest, effigy, note, ore node and alpha boss on the world map, on a clean compass and as icons in the world with arrows to what is out of view. about 20,000 points from the game&#x27;s own files, in layers you set to off, everywhere or nearby. track a pal, f3 focus, hides what you have already collected or beaten. user interface palworld">
+  <a class="shot" href="https://www.nexusmods.com/palworld/mods/6298" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../img/palworld-6298.webp" alt="" loading="lazy" decoding="async" width="720" height="405"></a>
+  <div class="body">
+    <div class="labels"><span class="side side-client" title="Install it for yourself, any server">Client</span><span class="cat">User Interface</span></div>
+    <h3><a href="https://www.nexusmods.com/palworld/mods/6298" rel="noopener">Lodestone</a></h3>
+    <p class="tagline">Map Compass and World Icons for Every Chest Effigy and Alpha (Client-Side)</p>
+    <p class="summary">Client-side. Every chest, effigy, note, ore node and alpha boss on the world map, on a clean compass and as icons in the world with arrows to what is out of view. About 20,000 points from the game&#x27;s own files, in layers you set to Off, Everywhere or Nearby. Track a Pal, F3 focus, hides what you have already collected or beaten.</p>
+    <dl class="stats">
+      <div><dt>Version</dt><dd>1.0.4</dd></div>
+      <div><dt>Downloads</dt><dd title="584 on Nexus Mods">584</dd></div>
+      <div><dt>Endorsed</dt><dd>6</dd></div>
+      <div><dt>Updated</dt><dd>2026-12-21</dd></div>
+    </dl>
+    <div class="actions"><a class="btn" href="https://www.nexusmods.com/palworld/mods/6298" rel="noopener">Nexus Mods</a></div>
+  </div>
+</article>
+<article class="mod" data-install="client" data-dl="147" data-updated="2026-12-20" data-created="2026-12-20" data-rank="2" data-name="palsearch" data-text="palsearch find any pal in any box (client-side) search every palbox tab and every dimensional pal storage page by species, nickname or passive, from a search bar inside the box screens. matches light up on the grid, enter jumps to the next box with one, g gathers them all onto the tab on screen. built for servers, where the game only sends one page at a time. client-side ue4ss lua. user interface palworld">
+  <a class="shot" href="https://www.nexusmods.com/palworld/mods/6297" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../img/palworld-6297.webp" alt="" loading="lazy" decoding="async" width="720" height="405"></a>
+  <div class="body">
+    <div class="labels"><span class="side side-client" title="Install it for yourself, any server">Client</span><span class="cat">User Interface</span></div>
+    <h3><a href="https://www.nexusmods.com/palworld/mods/6297" rel="noopener">PalSearch</a></h3>
+    <p class="tagline">Find Any Pal in Any Box (Client-Side)</p>
+    <p class="summary">Search EVERY Palbox tab and every Dimensional Pal Storage page by species, nickname or passive, from a search bar inside the box screens. Matches light up on the grid, Enter jumps to the next box with one, G gathers them all onto the tab on screen. Built for servers, where the game only sends one page at a time. Client-side UE4SS Lua.</p>
+    <dl class="stats">
+      <div><dt>Version</dt><dd>1.3.1</dd></div>
+      <div><dt>Downloads</dt><dd title="147 on Nexus Mods">147</dd></div>
+      <div><dt>Endorsed</dt><dd>1</dd></div>
+      <div><dt>Updated</dt><dd>2026-12-20</dd></div>
+    </dl>
+    <div class="actions"><a class="btn" href="https://www.nexusmods.com/palworld/mods/6297" rel="noopener">Nexus Mods</a></div>
+  </div>
+</article>
+  </div>
+  <p class="empty" id="empty" hidden>No mod matches that. Try a shorter word, or clear the filter.</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h2>Join the tehAon Discord</h2>
+      <a class="hub" href="https://discord.gg/DYCzCPSvwa" rel="noopener"><img src="../img/discord-banner-palworld.png" width="1200" height="300" loading="lazy" alt="Join tehAon's Hub on Discord: test fixes before they ship, request mods and features, vote on what I build next, get help with bugs"></a>
+      <p>Help test fixes before they go public, request mods or features, vote on what I build next, and get bug help. All free. Bugs can also go on each mod's Bugs tab on Nexus: <a href="https://discord.gg/DYCzCPSvwa" rel="noopener">discord.gg/DYCzCPSvwa</a></p>
+    </div>
+    <div>
+      <p class="fine">Every download lives on the mod's own page, so you always get the current release. Stats come from Nexus Mods and were last checked 2027-01-02.</p>
+      <p class="fine">Palworld is a trademark of Pocketpair. These are fan-made mods, not affiliated with or endorsed by Pocketpair.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var grid = document.getElementById('grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.mod'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var q = document.getElementById('q');
+  var sort = document.getElementById('sort');
+  var count = document.getElementById('count');
+  var empty = document.getElementById('empty');
+  var filter = 'all';
+  var SORT_LABEL = { dl: 'most downloaded first', updated: 'recently updated first', created: 'newest first', name: 'A to Z' };
+  var cmp = {
+    dl: function (a, b) { return a.dataset.rank - b.dataset.rank; },
+    updated: function (a, b) { return b.dataset.updated.localeCompare(a.dataset.updated) || a.dataset.rank - b.dataset.rank; },
+    created: function (a, b) { return b.dataset.created.localeCompare(a.dataset.created) || a.dataset.rank - b.dataset.rank; },
+    name: function (a, b) { return a.dataset.name.localeCompare(b.dataset.name); }
+  };
+  function wip(c) { return c.dataset.install === 'unreleased' ? 1 : 0; }
+  function apply() {
+    var words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    var shown = 0, pending = 0;
+    // Unreleased cards trail the released ones under every sort: they have nothing to download.
+    cards.slice().sort(function (a, b) { return wip(a) - wip(b) || cmp[sort.value](a, b); }).forEach(function (c) {
+      var ok = (filter === 'all' || c.dataset.install === filter) &&
+        words.every(function (w) { return c.dataset.text.indexOf(w) !== -1; });
+      c.hidden = !ok;
+      if (ok) { shown++; pending += wip(c); }
+      grid.appendChild(c);
+    });
+    empty.hidden = shown !== 0;
+    var out = shown - pending, parts = [];
+    if (out || !pending) parts.push(out + (out === 1 ? ' mod' : ' mods'));
+    if (pending) parts.push(pending + ' unreleased');
+    // Unreleased cards have no downloads or dates to sort by, so on their own they are always A to Z.
+    count.textContent = parts.join(' + ') + ' · ' + (pending && !out ? SORT_LABEL.name : SORT_LABEL[sort.value]);
+  }
+  chips.forEach(function (b) {
+    b.addEventListener('click', function () {
+      filter = b.dataset.filter;
+      chips.forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+  sort.addEventListener('change', apply);
+})();
+</script>
+</body>
+</html>
